@@ -10,3 +10,6 @@ wheels/
 .venv
 model.pt
 data/
+.env
+lm.pt
+test_images/
